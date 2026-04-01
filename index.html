@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wendian | Personal Website</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--bg:#0d0d0f;
+--text:#ffffff;
+--muted:#a0a0a0;
+--accent:#e63935;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+}
+
+body{
+background:var(--bg);
+color:var(--text);
+line-height:1.6;
+background-image: radial-gradient(circle at 20% 40%, rgba(200,30,30,0.3) 0%, rgba(13,13,15,1) 50%);
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:40px 20px;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:60px;
+}
+
+.logo{
+font-weight:700;
+font-size:20px;
+}
+
+nav a{
+color:var(--muted);
+margin-left:20px;
+text-decoration:none;
+}
+
+.hero{
+display:grid;
+grid-template-columns:1fr 1fr;
+align-items:center;
+gap:40px;
+margin-bottom:80px;
+}
+
+.hero img{
+width:100%;
+border-radius:20px;
+}
+
+.hero h1{
+font-size:60px;
+font-weight:800;
+line-height:1.1;
+}
+
+.hero p{
+color:var(--muted);
+margin-top:20px;
+}
+
+section{
+margin-top:80px;
+}
+
+section h2{
+font-size:32px;
+margin-bottom:20px;
+}
+
+.about p{
+max-width:600px;
+color:var(--muted);
+}
+
+.portfolio-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:20px;
+}
+
+.portfolio-grid img{
+width:100%;
+border-radius:16px;
+}
+
+.skills-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+gap:15px;
+margin-top:20px;
+}
+
+.skill{
+background:rgba(255,255,255,0.05);
+padding:15px;
+border-radius:10px;
+text-align:center;
+}
+
+.exp-item{
+background:rgba(255,255,255,0.05);
+padding:20px;
+border-radius:12px;
+margin-bottom:15px;
+}
+
+.contact p{
+color:var(--muted);
+}
+
+footer{
+margin-top:80px;
+text-align:center;
+color:var(--muted);
+font-size:14px;
+}
+
+@media(max-width:900px){
+.hero{
+grid-template-columns:1fr;
+text-align:center;
+}
+.hero h1{
+font-size:42px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<div class="logo">Wendian</div>
+<nav>
+<a href="#">Home</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#skills">Skills</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero">
+<div>
+<h1>WENDIAN</h1>
+<p>Producer · Actor · Content Creator<br>
+Exploring storytelling, film production and outdoor adventures.</p>
+</div>
+
+<img src="images/portrait.jpg" alt="portrait">
+</div>
+
+<section class="about">
+<h2>About Me</h2>
+<p>
+I’m Wendian, a filmmaker, actor and digital creator. 
+I enjoy visual storytelling, travel and building creative projects.
+My work combines film production, social media and outdoor adventure.
+</p>
+</section>
+
+<section id="portfolio">
+<h2>Portfolio</h2>
+
+<div class="portfolio-grid">
+<img src="images/work1.jpg">
+<img src="images/work2.jpg">
+<img src="images/work3.jpg">
+<img src="images/work4.jpg">
+</div>
+
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+
+<div class="skills-grid">
+<div class="skill">Basketball</div>
+<div class="skill">Scuba Diving</div>
+<div class="skill">Skydiving</div>
+<div class="skill">Motorcycle</div>
+<div class="skill">Frisbee</div>
+<div class="skill">Video Editing</div>
+<div class="skill">Visual Effects</div>
+<div class="skill">Content Strategy</div>
+</div>
+
+</section>
+
+<section>
+<h2>Experience</h2>
+
+<div class="exp-item">
+<h3>Film Producer</h3>
+<p>Worked on multiple film and media projects coordinating production and storytelling.</p>
+</div>
+
+<div class="exp-item">
+<h3>Actor</h3>
+<p>Participated in short films and performance projects.</p>
+</div>
+
+<div class="exp-item">
+<h3>Content Creator</h3>
+<p>Operated social media accounts and produced creative digital content.</p>
+</div>
+
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact</h2>
+<p>Email: your@email.com</p>
+<p>Instagram: @yourname</p>
+</section>
+
+<footer>
+© 2026 Wendian
+</footer>
+
+</div>
+
+</body>
+</html>
